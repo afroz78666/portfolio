@@ -1,0 +1,17 @@
+.projects-page {
+    padding-top: 100px;
+}
+
+.projects-header {
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.projects-subtitle {
+    font-size: var(--font-size-xl);
+    color: var(--color-text-secondary);
+}
+
+.projects-grid {
+    margin-top: var(--spacing-xl);
+}
